@@ -1,0 +1,37 @@
+[project]
+name = "bitnet-core"
+version = "0.1.0"
+description = "1.58-bit Ternary Quantization Inference Engine: Multiplier-Free Neural Compute with Zero FLOP Matrix Multiplication"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Ayush Kandwal", email = "ayushkandwal2007@gmail.com" }
+]
+keywords = ["bitnet", "quantization", "ternary", "llm", "inference-engine", "energy-efficient-ai", "transformer"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.scripts]
+bitnet-demo = "bitnet_core.demo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
